@@ -24,6 +24,7 @@ nano ~/.bash_profile
 Add the following lines to set the environment variables (replace x.x.x with the Maven version):
 
  export M2_HOME=/usr/local/apache-maven-x.x.x
+
  export PATH=$PATH:$M2_HOME/bin
 Save and close the file. If you used nano, press Ctrl + X, then Y, and finally Enter.
 
